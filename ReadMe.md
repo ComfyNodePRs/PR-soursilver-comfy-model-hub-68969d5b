@@ -2,6 +2,13 @@
 
 A lightweight, slide-out model downloader for **ComfyUI**. Search, inspect, and download models directly into your `ComfyUI/models/` folders from **Civitai**, **Civitai.red**, **Hugging Face**, and **GitHub** without leaving the ComfyUI interface.
 
+<p align="center">
+  <img src="assets/preview2.png" width="380" />
+</p>
+<p align="center">
+  <img src="assets/preview1.png" width="380" />
+</p>
+
 ## Features
 
 * **Multi-Source Search & URL Inspection:** Search across **Civitai.com**, **Civitai.red**, **Hugging Face**, and **GitHub**, or paste any direct model/repo URL to load its files immediately.
@@ -39,22 +46,8 @@ A lightweight, slide-out model downloader for **ComfyUI**. Search, inspect, and 
    git clone https://github.com/YOUR_USERNAME/ComfyModelHub.git
    
    ```
-
-3. Install dependencies (if a `requirements.txt` is present):
-
-   ```
-   cd ComfyModelHub
-   pip install -r requirements.txt
    
-   ```
-
 4. Restart **ComfyUI**.
-
-### Option 2: ComfyUI Manager
-
-*(Coming soon / once listed in the ComfyUI Registry)*
-
-Open **ComfyUI Manager** → **Custom Nodes Manager** → search for **ComfyModelHub** → click **Install** and restart ComfyUI.
 
 ## Usage
 
