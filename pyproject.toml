@@ -1,0 +1,14 @@
+[project]
+name = "soursilver-comfy-model-hub"
+description = "Slide-out model downloader for ComfyUI — search and download from Civitai, Civitai.red, Hugging Face, and GitHub with extra_model_paths.yaml support."
+version = "0.91.0"
+license = { file = "LICENSE" }
+dependencies = ["aiohttp", "pyyaml"]
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/soursilver-comfy-model-hub"
+
+[tool.comfy]
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "ComfyModelHub"
+Icon = ""
